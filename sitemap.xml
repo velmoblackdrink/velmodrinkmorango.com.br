@@ -201,7 +201,7 @@
   <!-- blog:inicio -->
   <url>
     <loc>https://velmodrinkmorango.com.br/blog.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -310,6 +310,12 @@
   <url>
     <loc>https://velmodrinkmorango.com.br/clareamento-de-axilas-e-virilha-laser-peeling-ou-creme.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://velmodrinkmorango.com.br/creme-clareador-para-axilas-e-virilha-como-escolher.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
